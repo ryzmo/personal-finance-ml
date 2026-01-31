@@ -1,0 +1,594 @@
+Amount,Transaction Type,Category,Account Name,Budget,spending_ratio,Target
+11.11,debit,19,Platinum Card,100.0,0.11109999999999999,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+24.22,debit,18,Silver Card,150.0,0.16146666666666665,0
+25.85,debit,18,Silver Card,150.0,0.17233333333333334,0
+18.45,debit,11,Silver Card,250.0,0.07379999999999999,0
+45.0,debit,21,Checking,150.0,0.3,0
+15.38,debit,11,Silver Card,250.0,0.061520000000000005,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+89.46,debit,13,Checking,65.0,1.3763076923076922,0
+34.87,debit,8,Platinum Card,75.0,0.4649333333333333,0
+43.54,debit,9,Platinum Card,150.0,0.2902666666666667,0
+32.91,debit,6,Platinum Card,15.0,2.194,0
+39.05,debit,19,Platinum Card,100.0,0.39049999999999996,0
+44.19,debit,9,Silver Card,150.0,0.2946,0
+64.11,debit,18,Silver Card,150.0,0.4274,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+50.21,debit,19,Platinum Card,100.0,0.5021,0
+17.38,debit,11,Silver Card,250.0,0.06952,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+69.99,debit,12,Checking,75.0,0.9331999999999999,0
+30.42,debit,8,Silver Card,75.0,0.4056,0
+25.0,debit,18,Silver Card,150.0,0.16666666666666666,0
+17.62,debit,18,Platinum Card,150.0,0.11746666666666668,0
+27.79,debit,9,Platinum Card,150.0,0.18526666666666666,0
+11.11,debit,19,Platinum Card,100.0,0.11109999999999999,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+57.02,debit,18,Platinum Card,150.0,0.3801333333333334,0
+65.0,debit,21,Checking,150.0,0.43333333333333335,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+10.66,debit,6,Platinum Card,15.0,0.7106666666666667,0
+106.8,debit,18,Platinum Card,150.0,0.712,0
+36.47,debit,8,Silver Card,75.0,0.4862666666666666,0
+89.52,debit,13,Checking,65.0,1.3772307692307693,0
+14.0,debit,0,Silver Card,50.0,0.28,0
+10.0,debit,18,Platinum Card,150.0,0.06666666666666667,0
+60.0,debit,21,Checking,150.0,0.4,0
+8.0,debit,18,Silver Card,150.0,0.05333333333333334,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+35.95,debit,9,Silver Card,150.0,0.2396666666666667,0
+23.51,debit,18,Silver Card,150.0,0.15673333333333334,0
+2.0,debit,2,Platinum Card,15.0,0.13333333333333333,0
+4.0,debit,2,Silver Card,15.0,0.26666666666666666,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+85.52,debit,18,Silver Card,150.0,0.5701333333333333,0
+32.21,debit,8,Silver Card,75.0,0.42946666666666666,0
+32.07,debit,9,Silver Card,150.0,0.2138,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+23.74,debit,9,Silver Card,150.0,0.15826666666666667,0
+10.69,debit,9,Platinum Card,150.0,0.07126666666666666,0
+42.24,debit,18,Platinum Card,150.0,0.2816,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+3.5,debit,2,Platinum Card,15.0,0.23333333333333334,0
+34.9,debit,8,Platinum Card,75.0,0.4653333333333333,0
+52.0,debit,21,Checking,150.0,0.3466666666666667,0
+20.72,debit,9,Platinum Card,150.0,0.13813333333333333,0
+5.09,debit,9,Platinum Card,150.0,0.03393333333333333,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+19.35,debit,9,Platinum Card,150.0,0.129,0
+89.52,debit,13,Checking,65.0,1.3772307692307693,0
+45.75,debit,19,Platinum Card,100.0,0.4575,0
+22.5,debit,9,Platinum Card,150.0,0.15,0
+8.49,debit,18,Platinum Card,150.0,0.056600000000000004,0
+3.5,debit,2,Platinum Card,15.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+19.5,debit,0,Silver Card,50.0,0.39,0
+23.34,debit,6,Platinum Card,15.0,1.556,0
+36.48,debit,18,Silver Card,150.0,0.24319999999999997,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+14.97,debit,19,Platinum Card,100.0,0.1497,0
+30.55,debit,8,Silver Card,75.0,0.4073333333333333,0
+11.76,debit,9,Silver Card,150.0,0.0784,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+16.06,debit,9,Silver Card,150.0,0.10706666666666666,0
+24.98,debit,18,Silver Card,150.0,0.16653333333333334,0
+17.64,debit,18,Silver Card,150.0,0.11760000000000001,0
+9.09,debit,9,Silver Card,150.0,0.0606,0
+38.32,debit,18,Platinum Card,150.0,0.2554666666666667,0
+24.74,debit,18,Platinum Card,150.0,0.16493333333333332,0
+41.16,debit,18,Silver Card,150.0,0.2744,0
+80.79,debit,9,Platinum Card,150.0,0.5386000000000001,0
+59.48,debit,18,Platinum Card,150.0,0.3965333333333333,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+82.36,debit,9,Platinum Card,150.0,0.5490666666666667,0
+13.89,debit,11,Platinum Card,250.0,0.055560000000000005,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+4.58,debit,8,Platinum Card,75.0,0.061066666666666665,0
+9.76,debit,18,Platinum Card,150.0,0.06506666666666666,0
+22.0,debit,18,Platinum Card,150.0,0.14666666666666667,0
+6.48,debit,9,Silver Card,150.0,0.0432,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+30.0,debit,21,Checking,150.0,0.2,0
+89.52,debit,13,Checking,65.0,1.3772307692307693,0
+7.0,debit,2,Platinum Card,15.0,0.4666666666666667,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+37.98,debit,8,Platinum Card,75.0,0.5064,0
+10.66,debit,18,Platinum Card,150.0,0.07106666666666667,0
+11.61,debit,11,Platinum Card,250.0,0.046439999999999995,0
+41.0,debit,18,Platinum Card,150.0,0.2733333333333333,0
+75.0,debit,1,Checking,75.0,1.0,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+24.22,debit,18,Silver Card,150.0,0.16146666666666665,0
+4.32,debit,9,Silver Card,150.0,0.028800000000000003,0
+35.15,debit,18,Silver Card,150.0,0.2343333333333333,0
+21.32,debit,9,Platinum Card,150.0,0.14213333333333333,0
+42.7,debit,11,Silver Card,250.0,0.1708,0
+224.7,debit,11,Platinum Card,250.0,0.8987999999999999,0
+41.34,debit,19,Platinum Card,100.0,0.41340000000000005,0
+210.79,debit,11,Silver Card,250.0,0.84316,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+22.98,debit,9,Silver Card,150.0,0.1532,0
+39.0,debit,8,Platinum Card,75.0,0.52,0
+51.05,debit,9,Platinum Card,150.0,0.3403333333333333,0
+68.47,debit,11,Platinum Card,250.0,0.27388,0
+5.09,debit,9,Platinum Card,150.0,0.03393333333333333,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+49.72,debit,19,Platinum Card,100.0,0.4972,0
+42.23,debit,9,Platinum Card,150.0,0.2815333333333333,0
+7.27,debit,6,Platinum Card,15.0,0.48466666666666663,0
+20.52,debit,6,Platinum Card,15.0,1.3679999999999999,0
+22.37,debit,11,Platinum Card,250.0,0.08948,0
+117.69,debit,19,Platinum Card,100.0,1.1769,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+30.0,debit,21,Checking,150.0,0.2,0
+111.18,debit,13,Checking,65.0,1.7104615384615385,0
+57.32,debit,9,Platinum Card,150.0,0.3821333333333333,0
+8000.0,debit,11,Checking,250.0,32.0,1
+27.77,debit,0,Platinum Card,50.0,0.5554,0
+33.3,debit,8,Platinum Card,75.0,0.44399999999999995,0
+78.0,debit,18,Platinum Card,150.0,0.52,0
+67.63,debit,9,Silver Card,150.0,0.45086666666666664,0
+60.0,debit,21,Checking,150.0,0.4,0
+29.0,debit,10,Silver Card,30.0,0.9666666666666667,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+6.41,debit,19,Platinum Card,100.0,0.0641,0
+31.0,debit,9,Silver Card,150.0,0.20666666666666667,0
+23.26,debit,18,Silver Card,150.0,0.15506666666666669,0
+26.04,debit,18,Silver Card,150.0,0.1736,0
+32.5,debit,19,Platinum Card,100.0,0.325,0
+39.44,debit,8,Silver Card,75.0,0.5258666666666666,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+9.62,debit,5,Silver Card,25.0,0.3848,0
+91.03,debit,9,Silver Card,150.0,0.6068666666666667,0
+38.63,debit,8,Platinum Card,75.0,0.5150666666666667,0
+6.11,debit,9,Platinum Card,150.0,0.04073333333333334,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+65.81,debit,18,Platinum Card,150.0,0.43873333333333336,0
+24.12,debit,9,Platinum Card,150.0,0.1608,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+4.0,debit,2,Platinum Card,15.0,0.26666666666666666,0
+30.0,debit,21,Checking,150.0,0.2,0
+16.18,debit,6,Platinum Card,15.0,1.0786666666666667,0
+9.56,debit,9,Platinum Card,150.0,0.06373333333333334,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+46.01,debit,9,Platinum Card,150.0,0.3067333333333333,0
+12.55,debit,9,Platinum Card,150.0,0.08366666666666667,0
+89.46,debit,13,Checking,65.0,1.3763076923076922,0
+7.02,debit,9,Platinum Card,150.0,0.046799999999999994,0
+60.0,debit,21,Checking,150.0,0.4,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+22.66,debit,6,Platinum Card,15.0,1.5106666666666666,0
+13.9,debit,9,Platinum Card,150.0,0.09266666666666667,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+38.52,debit,8,Platinum Card,75.0,0.5136000000000001,0
+2.69,debit,9,Platinum Card,150.0,0.017933333333333332,0
+75.0,debit,1,Checking,75.0,1.0,0
+30.0,debit,10,Silver Card,30.0,1.0,0
+8.5,debit,18,Silver Card,150.0,0.056666666666666664,0
+74.97,debit,19,Platinum Card,100.0,0.7497,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+9.62,debit,9,Silver Card,150.0,0.06413333333333333,0
+3.5,debit,2,Silver Card,15.0,0.23333333333333334,0
+22.66,debit,6,Platinum Card,15.0,1.5106666666666666,0
+7.57,debit,9,Silver Card,150.0,0.05046666666666667,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+36.44,debit,18,Silver Card,150.0,0.2429333333333333,0
+34.48,debit,8,Silver Card,75.0,0.45973333333333327,0
+44.25,debit,9,Silver Card,150.0,0.295,0
+212.32,debit,19,Platinum Card,100.0,2.1231999999999998,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+5.39,debit,9,Silver Card,150.0,0.03593333333333333,0
+30.0,debit,21,Checking,150.0,0.2,0
+89.46,debit,13,Checking,65.0,1.3763076923076922,0
+33.51,debit,8,Silver Card,75.0,0.4468,0
+36.24,debit,8,Platinum Card,75.0,0.4832,0
+15.23,debit,6,Silver Card,15.0,1.0153333333333334,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+28.54,debit,0,Platinum Card,50.0,0.5708,0
+75.0,debit,1,Checking,75.0,1.0,0
+28.93,debit,9,Platinum Card,150.0,0.19286666666666666,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+9.58,debit,6,Platinum Card,15.0,0.6386666666666667,0
+26.59,debit,18,Platinum Card,150.0,0.17726666666666666,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+33.67,debit,8,Silver Card,75.0,0.44893333333333335,0
+7.61,debit,9,Silver Card,150.0,0.05073333333333334,0
+34.38,debit,18,Silver Card,150.0,0.22920000000000001,0
+6.6,debit,0,Silver Card,50.0,0.132,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+40.44,debit,8,Silver Card,75.0,0.5392,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+6.27,debit,9,Silver Card,150.0,0.0418,0
+76.47,debit,19,Platinum Card,100.0,0.7646999999999999,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+30.0,debit,21,Checking,150.0,0.2,0
+89.4,debit,13,Checking,65.0,1.3753846153846154,0
+13.67,debit,6,Platinum Card,15.0,0.9113333333333333,0
+33.66,debit,8,Platinum Card,75.0,0.4488,0
+41.07,debit,8,Platinum Card,75.0,0.5476,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+14.98,debit,19,Platinum Card,100.0,0.14980000000000002,0
+23.47,debit,19,Platinum Card,100.0,0.2347,0
+75.0,debit,1,Checking,75.0,1.0,0
+42.31,debit,18,Platinum Card,150.0,0.2820666666666667,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+35.65,debit,8,Platinum Card,75.0,0.47533333333333333,0
+11.64,debit,9,Platinum Card,150.0,0.0776,0
+47.4,debit,0,Platinum Card,50.0,0.948,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+109.83,debit,19,Platinum Card,100.0,1.0983,0
+1247.44,debit,14,Checking,1100.0,1.1340363636363637,2
+30.0,debit,21,Checking,150.0,0.2,0
+18.0,debit,0,Platinum Card,50.0,0.36,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+38.86,debit,8,Platinum Card,75.0,0.5181333333333333,0
+7.87,debit,9,Platinum Card,150.0,0.05246666666666667,0
+47.16,debit,9,Platinum Card,150.0,0.31439999999999996,0
+89.4,debit,13,Checking,65.0,1.3753846153846154,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+10.17,debit,9,Platinum Card,150.0,0.0678,0
+8.8,debit,9,Platinum Card,150.0,0.05866666666666667,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+4.32,debit,9,Platinum Card,150.0,0.028800000000000003,0
+60.0,debit,21,Checking,150.0,0.4,0
+75.0,debit,1,Checking,75.0,1.0,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+47.38,debit,19,Platinum Card,100.0,0.4738,0
+69.4,debit,11,Platinum Card,250.0,0.2776,0
+6.83,debit,11,Platinum Card,250.0,0.02732,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+48.64,debit,18,Silver Card,150.0,0.32426666666666665,0
+5.0,debit,2,Platinum Card,15.0,0.3333333333333333,0
+38.0,debit,8,Silver Card,75.0,0.5066666666666667,0
+40.71,debit,8,Platinum Card,75.0,0.5428000000000001,0
+13.36,debit,9,Platinum Card,150.0,0.08906666666666667,0
+23.26,debit,18,Platinum Card,150.0,0.15506666666666669,0
+46.7,debit,18,Platinum Card,150.0,0.31133333333333335,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+15.66,debit,9,Platinum Card,150.0,0.1044,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+1209.18,debit,14,Checking,1100.0,1.0992545454545455,2
+27.0,debit,18,Silver Card,150.0,0.18,0
+38.06,debit,8,Silver Card,75.0,0.5074666666666667,0
+80.65,debit,11,Silver Card,250.0,0.3226,0
+31.2,debit,11,Silver Card,250.0,0.1248,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+19.98,debit,19,Platinum Card,100.0,0.1998,0
+30.0,debit,21,Checking,150.0,0.2,0
+53.68,debit,9,Silver Card,150.0,0.35786666666666667,0
+89.4,debit,13,Checking,65.0,1.3753846153846154,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+33.55,debit,9,Platinum Card,150.0,0.22366666666666665,0
+45.24,debit,11,Platinum Card,250.0,0.18096,0
+8.0,debit,18,Platinum Card,150.0,0.05333333333333334,0
+34.66,debit,8,Platinum Card,75.0,0.4621333333333333,0
+7.57,debit,9,Platinum Card,150.0,0.05046666666666667,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+29.98,debit,19,Platinum Card,100.0,0.2998,0
+25.4,debit,18,Silver Card,150.0,0.16933333333333334,0
+12.71,debit,0,Platinum Card,50.0,0.25420000000000004,0
+92.49,debit,9,Platinum Card,150.0,0.6165999999999999,0
+54.0,debit,18,Platinum Card,150.0,0.36,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+1209.18,debit,14,Checking,1100.0,1.0992545454545455,2
+23.66,debit,6,Platinum Card,15.0,1.5773333333333333,0
+36.51,debit,8,Platinum Card,75.0,0.48679999999999995,0
+53.95,debit,19,Platinum Card,100.0,0.5395,0
+30.0,debit,21,Checking,150.0,0.2,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+27.0,debit,0,Platinum Card,50.0,0.54,0
+14.19,debit,6,Platinum Card,15.0,0.946,0
+24.4,debit,9,Platinum Card,150.0,0.16266666666666665,0
+10.18,debit,9,Platinum Card,150.0,0.06786666666666666,0
+22.33,debit,18,Silver Card,150.0,0.14886666666666665,0
+4.8,debit,9,Platinum Card,150.0,0.032,0
+37.43,debit,9,Platinum Card,150.0,0.24953333333333333,0
+10.15,debit,9,Platinum Card,150.0,0.06766666666666667,0
+89.54,debit,13,Checking,65.0,1.3775384615384616,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+22.8,debit,0,Platinum Card,50.0,0.456,0
+15.47,debit,11,Platinum Card,250.0,0.061880000000000004,0
+6.4,debit,11,Platinum Card,250.0,0.0256,0
+23.26,debit,18,Platinum Card,150.0,0.15506666666666669,0
+20.0,debit,0,Silver Card,50.0,0.4,0
+29.15,debit,8,Silver Card,75.0,0.38866666666666666,0
+10.02,debit,11,Silver Card,250.0,0.04008,0
+75.0,debit,1,Checking,75.0,1.0,0
+5.64,debit,9,Silver Card,150.0,0.037599999999999995,0
+37.41,debit,11,Platinum Card,250.0,0.14964,0
+16.8,debit,0,Silver Card,50.0,0.336,0
+74.99,debit,12,Checking,75.0,0.9998666666666666,0
+28.4,debit,18,Silver Card,150.0,0.18933333333333333,0
+6.27,debit,9,Silver Card,150.0,0.0418,0
+5.64,debit,9,Silver Card,150.0,0.037599999999999995,0
+8.0,debit,18,Silver Card,150.0,0.05333333333333334,0
+13.13,debit,19,Platinum Card,100.0,0.1313,0
+30.03,debit,8,Silver Card,75.0,0.40040000000000003,0
+148.15,debit,9,Silver Card,150.0,0.9876666666666667,0
+1209.18,debit,14,Checking,1100.0,1.0992545454545455,2
+3.0,debit,2,Silver Card,15.0,0.2,0
+20.65,debit,6,Platinum Card,15.0,1.3766666666666665,0
+21.38,debit,9,Platinum Card,150.0,0.14253333333333332,0
+13.48,debit,9,Platinum Card,150.0,0.08986666666666666,0
+40.0,debit,21,Checking,150.0,0.26666666666666666,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+12.64,debit,9,Platinum Card,150.0,0.08426666666666667,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+10.29,debit,18,Platinum Card,150.0,0.0686,0
+89.54,debit,13,Checking,65.0,1.3775384615384616,0
+27.0,debit,18,Silver Card,150.0,0.18,0
+21.39,debit,9,Silver Card,150.0,0.1426,0
+17.1,debit,11,Silver Card,250.0,0.0684,0
+60.0,debit,21,Checking,150.0,0.4,0
+20.01,debit,8,Silver Card,75.0,0.26680000000000004,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+3.0,debit,2,Silver Card,15.0,0.2,0
+56.52,debit,18,Silver Card,150.0,0.3768,0
+49.99,debit,19,Platinum Card,100.0,0.4999,0
+41.72,debit,19,Platinum Card,100.0,0.4172,0
+24.3,debit,19,Platinum Card,100.0,0.243,0
+75.0,debit,1,Checking,75.0,1.0,0
+43.01,debit,19,Platinum Card,100.0,0.4301,0
+30.38,debit,8,Silver Card,75.0,0.40506666666666663,0
+21.38,debit,6,Platinum Card,15.0,1.4253333333333333,0
+22.14,debit,11,Platinum Card,250.0,0.08856,0
+28.0,debit,11,Platinum Card,250.0,0.112,0
+38.4,debit,11,Platinum Card,250.0,0.1536,0
+56.07,debit,6,Platinum Card,15.0,3.738,0
+32.47,debit,8,Platinum Card,75.0,0.43293333333333334,0
+7.48,debit,8,Platinum Card,75.0,0.09973333333333334,0
+75.99,debit,12,Checking,75.0,1.0131999999999999,0
+44.99,debit,19,Platinum Card,100.0,0.4499,0
+12.0,debit,0,Silver Card,50.0,0.24,0
+14.0,debit,0,Silver Card,50.0,0.28,0
+55.04,debit,9,Silver Card,150.0,0.36693333333333333,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+42.1,debit,19,Platinum Card,100.0,0.42100000000000004,0
+23.49,debit,18,Platinum Card,150.0,0.1566,0
+45.0,debit,21,Checking,150.0,0.3,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+58.79,debit,9,Silver Card,150.0,0.3919333333333333,0
+30.0,debit,10,Silver Card,30.0,1.0,0
+65.0,debit,13,Checking,65.0,1.0,0
+28.92,debit,8,Silver Card,75.0,0.3856,0
+6.06,debit,9,Silver Card,150.0,0.0404,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+75.0,debit,1,Checking,75.0,1.0,0
+21.06,debit,9,Silver Card,150.0,0.1404,0
+11.7,debit,19,Platinum Card,100.0,0.11699999999999999,0
+4.21,debit,19,Platinum Card,100.0,0.0421,0
+75.0,debit,12,Checking,75.0,1.0,0
+31.32,debit,8,Silver Card,75.0,0.4176,0
+9.47,debit,18,Silver Card,150.0,0.06313333333333333,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+86.97,debit,11,Silver Card,250.0,0.34788,0
+11.76,debit,20,Platinum Card,15.0,0.784,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+65.0,debit,21,Checking,150.0,0.43333333333333335,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+27.47,debit,18,Platinum Card,150.0,0.18313333333333331,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+24.01,debit,8,Platinum Card,75.0,0.3201333333333334,0
+30.54,debit,9,Platinum Card,150.0,0.2036,0
+65.0,debit,13,Checking,65.0,1.0,0
+8.21,debit,9,Platinum Card,150.0,0.05473333333333334,0
+4.59,debit,9,Platinum Card,150.0,0.0306,0
+60.0,debit,21,Checking,150.0,0.4,0
+8.0,debit,0,Platinum Card,50.0,0.16,0
+32.75,debit,18,Platinum Card,150.0,0.21833333333333332,0
+37.45,debit,19,Platinum Card,100.0,0.37450000000000006,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+46.96,debit,9,Silver Card,150.0,0.31306666666666666,0
+33.8,debit,8,Silver Card,75.0,0.4506666666666666,0
+75.0,debit,12,Checking,75.0,1.0,0
+25.77,debit,18,Silver Card,150.0,0.1718,0
+32.07,debit,9,Silver Card,150.0,0.2138,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+92.04,debit,9,Silver Card,150.0,0.6136,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+11.76,debit,20,Platinum Card,15.0,0.784,0
+7.0,debit,18,Silver Card,150.0,0.04666666666666667,0
+34.08,debit,8,Platinum Card,75.0,0.45439999999999997,0
+27.17,debit,19,Platinum Card,100.0,0.2717,0
+49.0,debit,21,Checking,150.0,0.32666666666666666,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+65.0,debit,13,Checking,65.0,1.0,0
+3.02,debit,18,Platinum Card,150.0,0.020133333333333333,0
+8.0,debit,18,Platinum Card,150.0,0.05333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+16.23,debit,9,Platinum Card,150.0,0.1082,0
+13.84,debit,19,Platinum Card,100.0,0.1384,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+37.51,debit,8,Platinum Card,75.0,0.5001333333333333,0
+5.2,debit,2,Platinum Card,15.0,0.3466666666666667,0
+75.0,debit,12,Checking,75.0,1.0,0
+16.04,debit,19,Platinum Card,100.0,0.1604,0
+49.63,debit,0,Platinum Card,50.0,0.9926,0
+4.46,debit,9,Platinum Card,150.0,0.029733333333333334,0
+12.84,debit,2,Platinum Card,15.0,0.856,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+35.9,debit,19,Platinum Card,100.0,0.359,0
+11.76,debit,20,Platinum Card,15.0,0.784,0
+27.54,debit,19,Platinum Card,100.0,0.2754,0
+30.0,debit,21,Checking,150.0,0.2,0
+10.7,debit,9,Platinum Card,150.0,0.07133333333333333,0
+30.0,debit,10,Platinum Card,30.0,1.0,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+65.0,debit,13,Checking,65.0,1.0,0
+41.34,debit,9,Platinum Card,150.0,0.2756,0
+38.94,debit,8,Platinum Card,75.0,0.5192,0
+16.87,debit,9,Platinum Card,150.0,0.11246666666666667,0
+20.64,debit,18,Platinum Card,150.0,0.1376,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+10.89,debit,9,Platinum Card,150.0,0.0726,0
+14.4,debit,0,Silver Card,50.0,0.28800000000000003,0
+64.52,debit,18,Silver Card,150.0,0.4301333333333333,0
+29.56,debit,11,Silver Card,250.0,0.11824,0
+75.0,debit,12,Checking,75.0,1.0,0
+40.0,debit,0,Platinum Card,50.0,0.8,0
+14.74,debit,18,Silver Card,150.0,0.09826666666666667,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+39.08,debit,8,Platinum Card,75.0,0.5210666666666667,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+13.9,debit,20,Platinum Card,15.0,0.9266666666666666,0
+16.94,debit,19,Platinum Card,100.0,0.16940000000000002,0
+38.56,debit,19,Platinum Card,100.0,0.3856,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+3.2,debit,19,Platinum Card,100.0,0.032,0
+30.0,debit,21,Checking,150.0,0.2,0
+65.0,debit,13,Checking,65.0,1.0,0
+35.24,debit,8,Silver Card,75.0,0.4698666666666667,0
+98.19,debit,18,Silver Card,150.0,0.6546,0
+23.11,debit,18,Silver Card,150.0,0.15406666666666666,0
+2.02,debit,9,Silver Card,150.0,0.013466666666666667,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+32.53,debit,18,Silver Card,150.0,0.21686666666666668,0
+27.96,debit,11,Platinum Card,250.0,0.11184000000000001,0
+8.0,debit,18,Platinum Card,150.0,0.05333333333333334,0
+36.76,debit,8,Platinum Card,75.0,0.4901333333333333,0
+30.99,debit,11,Platinum Card,250.0,0.12395999999999999,0
+34.33,debit,18,Platinum Card,150.0,0.22886666666666666,0
+75.0,debit,12,Checking,75.0,1.0,0
+34.82,debit,18,Platinum Card,150.0,0.23213333333333333,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+30.0,debit,10,Platinum Card,30.0,1.0,0
+13.9,debit,20,Platinum Card,15.0,0.9266666666666666,0
+23.0,debit,9,Platinum Card,150.0,0.15333333333333332,0
+23.24,debit,18,Platinum Card,150.0,0.1549333333333333,0
+3.75,debit,2,Platinum Card,15.0,0.25,0
+5.64,debit,9,Platinum Card,150.0,0.037599999999999995,0
+30.0,debit,21,Checking,150.0,0.2,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+65.0,debit,13,Checking,65.0,1.0,0
+10.69,debit,9,Silver Card,150.0,0.07126666666666666,0
+33.16,debit,8,Silver Card,75.0,0.44213333333333327,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+15.0,debit,0,Silver Card,50.0,0.3,0
+41.83,debit,8,Silver Card,75.0,0.5577333333333333,0
+75.0,debit,1,Checking,75.0,1.0,0
+9200.0,debit,11,Checking,250.0,36.8,1
+15.0,debit,0,Silver Card,50.0,0.3,0
+30.64,debit,8,Silver Card,75.0,0.40853333333333336,0
+75.0,debit,12,Checking,75.0,1.0,0
+7.0,debit,2,Silver Card,15.0,0.4666666666666667,0
+99.47,debit,9,Silver Card,150.0,0.6631333333333334,0
+24.97,debit,18,Silver Card,150.0,0.16646666666666665,0
+24.0,debit,18,Silver Card,150.0,0.16,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+229.9,debit,11,Platinum Card,250.0,0.9196,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+13.9,debit,20,Platinum Card,15.0,0.9266666666666666,0
+19.0,debit,0,Silver Card,50.0,0.38,0
+92.98,debit,9,Platinum Card,150.0,0.6198666666666667,0
+23.26,debit,18,Platinum Card,150.0,0.15506666666666669,0
+103.14,debit,11,Platinum Card,250.0,0.41256,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+65.0,debit,13,Checking,65.0,1.0,0
+30.0,debit,21,Checking,150.0,0.2,0
+87.14,debit,9,Silver Card,150.0,0.5809333333333333,0
+89.99,debit,19,Platinum Card,100.0,0.8998999999999999,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+36.42,debit,8,Silver Card,75.0,0.48560000000000003,0
+29.83,debit,9,Platinum Card,150.0,0.19886666666666666,0
+8.82,debit,18,Platinum Card,150.0,0.058800000000000005,0
+28.0,debit,18,Platinum Card,150.0,0.18666666666666668,0
+26.67,debit,18,Silver Card,150.0,0.1778,0
+2.5,debit,2,Silver Card,15.0,0.16666666666666666,0
+30.0,debit,10,Silver Card,30.0,1.0,0
+44.31,debit,11,Platinum Card,250.0,0.17724,0
+5.35,debit,9,Platinum Card,150.0,0.035666666666666666,0
+44.92,debit,18,Silver Card,150.0,0.29946666666666666,0
+15.77,debit,9,Platinum Card,150.0,0.10513333333333333,0
+75.0,debit,12,Checking,75.0,1.0,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+36.36,debit,8,Platinum Card,75.0,0.4848,0
+3.96,debit,9,Platinum Card,150.0,0.0264,0
+23.47,debit,18,Platinum Card,150.0,0.15646666666666667,0
+13.9,debit,20,Platinum Card,15.0,0.9266666666666666,0
+18.0,debit,0,Silver Card,50.0,0.36,0
+125.0,debit,11,Checking,250.0,0.5,0
+11.72,debit,9,Silver Card,150.0,0.07813333333333333,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+30.0,debit,21,Checking,150.0,0.2,0
+65.0,debit,13,Checking,65.0,1.0,0
+26.67,debit,18,Silver Card,150.0,0.1778,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+60.0,debit,21,Checking,150.0,0.4,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+33.15,debit,9,Platinum Card,150.0,0.221,0
+19.0,debit,10,Platinum Card,30.0,0.6333333333333333,0
+3.5,debit,18,Platinum Card,150.0,0.023333333333333334,0
+75.0,debit,1,Checking,75.0,1.0,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+34.69,debit,8,Platinum Card,75.0,0.4625333333333333,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+39.43,debit,18,Platinum Card,150.0,0.26286666666666664,0
+66.75,debit,11,Silver Card,250.0,0.267,0
+3.0,debit,2,Platinum Card,15.0,0.2,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+75.0,debit,12,Checking,75.0,1.0,0
+68.04,debit,11,Platinum Card,250.0,0.27216,0
+41.78,debit,18,Silver Card,150.0,0.27853333333333335,0
+13.09,debit,19,Platinum Card,100.0,0.1309,0
+1100.0,debit,14,Checking,1100.0,1.0,2
+41.24,debit,18,Silver Card,150.0,0.27493333333333336,0
+13.9,debit,20,Platinum Card,15.0,0.9266666666666666,0
+3.75,debit,2,Platinum Card,15.0,0.25,0
+12.87,debit,0,Platinum Card,50.0,0.25739999999999996,0
+19.3,debit,0,Platinum Card,50.0,0.386,0
+28.77,debit,8,Platinum Card,75.0,0.3836,0
+65.09,debit,9,Silver Card,150.0,0.43393333333333334,0
+26.25,debit,11,Silver Card,250.0,0.105,0
+10.69,debit,16,Platinum Card,11.0,0.9718181818181818,0
+30.0,debit,21,Checking,150.0,0.2,0
+65.0,debit,13,Checking,65.0,1.0,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+46.44,debit,9,Platinum Card,150.0,0.3096,0
+47.66,debit,19,Platinum Card,100.0,0.47659999999999997,0
+35.0,debit,21,Checking,150.0,0.23333333333333334,0
+60.0,debit,21,Checking,150.0,0.4,0
+75.0,debit,1,Checking,75.0,1.0,0
+40.81,debit,0,Platinum Card,50.0,0.8162,0
+2.75,debit,2,Platinum Card,15.0,0.18333333333333332,0
+131.1,debit,18,Platinum Card,150.0,0.874,0
+27.71,debit,9,Platinum Card,150.0,0.18473333333333333,0
+24.63,debit,19,Platinum Card,100.0,0.2463,0
+33.46,debit,8,Platinum Card,75.0,0.4461333333333333,0
+4.27,debit,8,Platinum Card,75.0,0.05693333333333333,0
+1.75,debit,2,Platinum Card,15.0,0.11666666666666667,0
+75.0,debit,12,Checking,75.0,1.0,0
